@@ -27,7 +27,7 @@ val gintypeMultiglidePatch = bytecodePatch(
     name = "MultiGlide",
     description = "Two-finger swipe and tap+swipe chorded gesture typing powered by the Kinetica " +
         "algorithm and Gboard's own dictionary. Ported from GinType (srwi/GinType, GPLv3).",
-    default = false,
+    default = true,
 ) {
     compatibleWith(COMPATIBILITY_GBOARD)
 
