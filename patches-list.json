@@ -162,7 +162,7 @@
           "description": "The package name to install under. Must be a valid Android package name that differs from com.google.android.inputmethod.latin.",
           "required": true,
           "type": "kotlin.String",
-          "default": "app.morphe.android.inputmethod.latin",
+          "default": "com.oomblues.inputmethod.latin",
           "values": null
         }
       ]
