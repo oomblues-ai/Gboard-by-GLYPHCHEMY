@@ -535,7 +535,7 @@ val gboardCustomSymbolsPatch = gboardPublicResourcePatch(
     // Lpey; (KeyboardProviderReceiverWrapper, per its own log strings), the keyboard
     // wrapper Lpbw; is Lovs; ("KeyboardWrapper.onKeyboardReady"), metrics is
     // Lidl;->b(Lpwf;)Lxai; and the footer consumer is Lgve;. All six sub-patches apply.
-    default = true
+    default = false
 ) {
     compatibleWith(COMPATIBILITY_GBOARD)
 
@@ -550,7 +550,7 @@ val gboardRoundedKeyboardPatch = gboardPublicResourcePatch(
     featureId = "rounded_keyboard_panel",
     name = "Rounded Keyboard Panel",
     description = "調整鍵盤面板圓角，支援每個角獨立設定半徑\nAdjust keyboard panel corner radii, with per-corner radius control.",
-    default = true
+    default = false
 ) {
     compatibleWith(COMPATIBILITY_GBOARD)
 
@@ -869,7 +869,7 @@ val gboardWebClipboardPatch = gboardDirectResourcePatch(
 val gboardEditingAccessPointsPatch = gboardDirectResourcePatch(
     name = "Toolbar Editing Buttons",
     description = "Add Select All, Copy, Cut and Paste to the menu.",
-    default = true,
+    default = false,
 ) {
     compatibleWith(COMPATIBILITY_GBOARD)
 
@@ -965,7 +965,7 @@ val gboardCustomKeySoundsPatch = gboardDirectResourcePatch(
 val gboardSmoothSuggestionAnimationsPatch = gboardDirectResourcePatch(
     name = "Smooth Suggestion Animations",
     description = "Animate updated suggestions with one of six selectable visual styles.",
-    default = false,
+    default = true,
 ) {
     compatibleWith(gboardCompatibility18_8())
 
@@ -1145,7 +1145,7 @@ val gboardClipboardLinkCleanerPublicPatch = gboardDirectResourcePatch(
     name = "Clean clipboard links",
     description = "Remove common tracking parameters from links when copied, including YouTube's " +
         "si value and website utm_ tags. Turn it off in Gboard Patches → Clipboard.",
-    default = true,
+    default = false,
 ) {
     compatibleWith(COMPATIBILITY_GBOARD)
 

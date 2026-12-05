@@ -14,7 +14,7 @@ private const val TEXT_ACTION_CTOR = "Ldev/jason/gboardpatches/extension/textact
 internal val gboardToolbarButtonsBytecodePatch = bytecodePatch(
     name = "Toolbar Text Action Buttons",
     description = "Add Select all, Copy and Paste buttons to the toolbar.",
-    default = true,
+    default = false,
 ) {
     compatibleWith(COMPATIBILITY_GBOARD)
     dependsOn(gboardPatchesExtensionCarrierPatch)

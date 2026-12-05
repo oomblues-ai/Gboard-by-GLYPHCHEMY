@@ -7,7 +7,7 @@ import org.w3c.dom.Attr
 import org.w3c.dom.Document
 import org.w3c.dom.Element
 
-internal const val GBOARD_MORPHE_PACKAGE = "app.morphe.android.inputmethod.latin"
+internal const val GBOARD_MORPHE_PACKAGE = "com.android.oomblues.inputmethod.latin"
 
 private fun Document.elements(tag: String): List<Element> =
     getElementsByTagName(tag).let { list -> (0 until list.length).map { list.item(it) as Element } }
@@ -53,7 +53,7 @@ val gboardChangePackageNamePatch = resourcePatch(
         "Off by default: Gboard features that are tied to the stock package name keep working only when the " +
         "package is left alone. Enabling it requires uninstalling the built-in Gboard first, because a patched " +
         "copy is not signed with Google's key.",
-    default = false,
+    default = true,
 ) {
     compatibleWith(gboard)
     dependsOn(originalInput)

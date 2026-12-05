@@ -30,7 +30,7 @@ internal val gboardImeServiceCapturePatch = bytecodePatch(
     name = "Toolbar Text Action Service Capture",
     description = "Bind Gboard's InputMethodService instance to the extension so toolbar text actions " +
         "can operate on the current input connection, and release it when the service is destroyed.",
-    default = true,
+    default = false,
 ) {
     compatibleWith(COMPATIBILITY_GBOARD)
     dependsOn(gboardPatchesExtensionCarrierPatch)

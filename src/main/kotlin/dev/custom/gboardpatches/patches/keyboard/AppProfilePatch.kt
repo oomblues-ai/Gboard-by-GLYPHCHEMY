@@ -61,7 +61,7 @@ val appProfilePatch = bytecodePatch(
         "additional_keyboard_theme preference. Several rules can be kept and cleared from " +
         "Gboard's settings as a package=tokens list, next to the single rule. A session override " +
         "can be set for the app in focus and lasts until another app is focused.",
-    default = true,
+    default = false,
 ) {
     compatibleWith(
         Compatibility(

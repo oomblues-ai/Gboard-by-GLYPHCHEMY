@@ -8,7 +8,7 @@ import dev.jason.gboardpatches.patches.shared.Constants.COMPATIBILITY_GBOARD
 internal val gboardToolbarHotkeysBytecodePatch = bytecodePatch(
     name = "Toolbar Hotkeys",
     description = "Add eight configurable hotkey slots to Gboard's toolbar.",
-    default = true,
+    default = false,
 ) {
     compatibleWith(COMPATIBILITY_GBOARD)
     dependsOn(gboardPatchesExtensionCarrierPatch)

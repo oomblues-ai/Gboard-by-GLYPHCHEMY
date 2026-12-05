@@ -159,7 +159,7 @@ val gboardToolbarRoundChipsPatch = resourcePatch(
     name = "Toolbar Round Chips",
     description = "Draw adaptive circular backgrounds behind the top toolbar icons and keep a fixed " +
         "chip behind the menu grid button. Both toggles live in Gboard Patches settings.",
-    default = true,
+    default = false,
 ) {
     compatibleWith(gboard)
 
